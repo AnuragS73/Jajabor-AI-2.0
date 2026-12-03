@@ -2,6 +2,8 @@
 *.xlsx
 .cache/
 post_gree.txt
+password_encoder.py
+test_supabase_connection.py
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
