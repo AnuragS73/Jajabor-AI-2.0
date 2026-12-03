@@ -1,6 +1,7 @@
 # Project Based
 *.xlsx
 .cache/
+post_gree.txt
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

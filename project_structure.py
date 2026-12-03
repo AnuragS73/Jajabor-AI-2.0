@@ -6,9 +6,8 @@ from pathlib import Path
 # PROJECT CONFIGURATION
 # ============================================================
 
-PROJECT_ROOT = Path(
-    r"C:\Users\AnuragS\OneDrive\PC - D drive\AI Projects\Jajabor-AI-2.0"
-)
+PROJECT_ROOT = Path(__file__).resolve().parent
+# print(PROJECT_ROOT)
 
 
 # ============================================================
