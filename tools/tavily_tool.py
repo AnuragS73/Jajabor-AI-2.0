@@ -6,7 +6,7 @@ sys.path.insert(
     0, str(Path(__file__).resolve().parents[1])
 )
 
-##from tools.http import fetch
+from tools.http import fetch
 from config import setting
 
 
