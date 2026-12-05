@@ -1,9 +1,16 @@
+import sys
+from pathlib import Path
+
 import hashlib, json
 import psycopg
 from psycopg.types.json import Jsonb
 from pgvector.psycopg import register_vector
+
+sys.path.insert(
+    0, str(Path(__file__).resolve().parents[1])
+)
+
 from config import setting
-from pathlib import Path
 
 def connect():
     c = psycopg.connect(
