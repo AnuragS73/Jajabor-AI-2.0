@@ -4,7 +4,7 @@
 post_gree.txt
 password_encoder.py
 test_supabase_connection.py
-/manual_tests/
+/manual_test/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
